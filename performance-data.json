@@ -1,0 +1,63 @@
+{
+  "portfolioName": "Cancer Vaccines Portfolio",
+  "lastUpdated": "2024-03-20",
+  "timeRanges": {
+    "YTD": {
+      "dates": [
+        "2024-01-01", "2024-01-15", "2024-01-30",
+        "2024-02-15", "2024-02-28", "2024-03-15", "2024-03-20"
+      ],
+      "portfolioData": [0, 0.5, 1.2, 0.8, 1.5, 0.9, 1.1],
+      "benchmarks": {
+        "NASDAQ Biotechnology": [-0.2, 0.3, 0.8, 0.4, 1.0, 0.5, 0.7],
+        "S&P 500 Healthcare": [-0.1, 0.4, 0.9, 0.6, 1.2, 0.8, 1.0],
+        "Global Cancer Therapy ETF": [0.1, 0.6, 1.4, 1.0, 1.8, 1.2, 1.5],
+        "Healthcare Innovation ETF": [-0.3, 0.2, 0.7, 0.3, 0.9, 0.4, 0.6]
+      },
+      "summary": {
+        "performance": 1.1,
+        "profit": 11000,
+        "highestDailyReturn": 1.8,
+        "lowestDailyReturn": -0.3
+      }
+    },
+    "Last Month": {
+      "dates": [
+        "2024-02-20", "2024-02-25", "2024-03-01",
+        "2024-03-05", "2024-03-10", "2024-03-15", "2024-03-20"
+      ],
+      "portfolioData": [0, 0.3, 0.8, 0.5, 1.2, 0.7, 0.9],
+      "benchmarks": {
+        "NASDAQ Biotechnology": [-0.1, 0.2, 0.6, 0.3, 0.9, 0.4, 0.6],
+        "S&P 500 Healthcare": [0, 0.3, 0.7, 0.4, 1.0, 0.6, 0.8],
+        "Global Cancer Therapy ETF": [0.2, 0.5, 1.0, 0.7, 1.4, 0.9, 1.2],
+        "Healthcare Innovation ETF": [-0.2, 0.1, 0.5, 0.2, 0.8, 0.3, 0.5]
+      },
+      "summary": {
+        "performance": 0.9,
+        "profit": 9000,
+        "highestDailyReturn": 1.4,
+        "lowestDailyReturn": -0.2
+      }
+    },
+    "Last Week": {
+      "dates": [
+        "2024-03-14", "2024-03-15", "2024-03-16",
+        "2024-03-17", "2024-03-18", "2024-03-19", "2024-03-20"
+      ],
+      "portfolioData": [0, 0.2, 0.5, 0.3, 0.8, 0.4, 0.6],
+      "benchmarks": {
+        "NASDAQ Biotechnology": [-0.1, 0.1, 0.3, 0.1, 0.5, 0.2, 0.4],
+        "S&P 500 Healthcare": [0, 0.2, 0.4, 0.2, 0.6, 0.3, 0.5],
+        "Global Cancer Therapy ETF": [0.1, 0.3, 0.6, 0.4, 0.9, 0.5, 0.7],
+        "Healthcare Innovation ETF": [-0.2, 0, 0.2, 0, 0.4, 0.1, 0.3]
+      },
+      "summary": {
+        "performance": 0.6,
+        "profit": 6000,
+        "highestDailyReturn": 0.9,
+        "lowestDailyReturn": -0.2
+      }
+    }
+  }
+}
